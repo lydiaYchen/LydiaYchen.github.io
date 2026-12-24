@@ -29,7 +29,7 @@ Selected papers: **NeurIPS’26, NeurIPS’25, FC’25, ARES’25** [and more](s
 
 Large models can be trained by many computers that do not fully trust each other. We keep this training robust, even when some of them send harmful updates.
 
-Selected papers: **ACL Findings’26, ICML’23, DSN’23** [and more](research2.md)
+Selected papers: **NeurIPS'26, ACL Findings’26, ICML’23, DSN’23** [and more](research2.md)
 
 🏆 Spotlight paper. The papers above are only a selection. See [all publications](research2.md).
   
