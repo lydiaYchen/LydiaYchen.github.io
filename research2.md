@@ -26,6 +26,8 @@ url={https://arxiv.org/abs/2609.33702}
 </pre>
 </details>
 
+---
+
 ### Safety Reconstructed: Generative Modeling via Masked Diffusion Builds Strong Safety Guardrails
 
 Gert Lek, Abele Malan, Chaoyi Zhu, Pin-Yu Chen, Robert Birke, Lydia Chen
