@@ -18,15 +18,11 @@ subtitle: Distributed Machine Learning Systems Lab
 .home { color: #000; font-size: 19px; line-height: 1.55; }
 .home p { margin: 0 0 24px; }
 .home h2 { color: #000; font-size: 40px; font-weight: 800; line-height: 1.1; margin: 72px 0 28px; }
-.home h3 { color: #000; font-size: 25px; font-weight: 800; line-height: 1.2; margin: 0 0 10px; }
+.home h3 { color: #000; font-size: 25px; font-weight: 800; line-height: 1.2; margin: 32px 0 8px; }
 .home .lead-text { font-size: 28px; font-weight: 700; line-height: 1.35; margin: 16px 0 28px; }
 .home a { color: #0b5563; }
 .home a:hover { color: #000; }
 
-/* two research topics, side by side */
-.home .topics { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; margin-bottom: 32px; }
-.home .topics p { margin: 0; }
-.home .topics h3 { font-size: 23px; }
 
 /* news: colour band over the full window width, compact rows.
    Deep teal, a darker shade of the navbar colour. To change it, edit --band. */
@@ -47,7 +43,6 @@ subtitle: Distributed Machine Learning Systems Lab
 @media (max-width: 767px) {
   .home .lead-text { font-size: 24px; }
   .home h2 { font-size: 34px; margin-top: 56px; }
-  .home .topics { grid-template-columns: 1fr; gap: 32px; }
   .home .venue { grid-template-columns: 1fr; gap: 2px; margin-bottom: 14px; }
 }
 </style>
@@ -62,16 +57,13 @@ subtitle: Distributed Machine Learning Systems Lab
 
 <h2>Research</h2>
 
-<div class="topics">
-  <div>
-    <h3>Structured data generation</h3>
-    <p>How can we generate tables, graphs and time series that are as useful as real data? I design diffusion and language models that create realistic data for natural science and manufacturing, and protect the privacy of the original records. My recent work also deepens the theory behind these models, to explain how and why they work.</p>
-  </div>
-  <div>
-    <h3>AI safety</h3>
-    <p>How can we keep generative models safe when people try to attack or misuse them? I study what happens inside the models and use it to build guardrails against harmful output. I also design watermarks that show where generated content comes from.</p>
-  </div>
-</div>
+<h3>Structured data generation</h3>
+
+<p>How can we generate tables, graphs and time series that are as useful as real data? I design diffusion and language models that create realistic data for natural science and manufacturing, and protect the privacy of the original records. My recent work also deepens the theory behind these models, to explain how and why they work.</p>
+
+<h3>AI safety</h3>
+
+<p>How can we keep generative models safe when people try to attack or misuse them? I study what happens inside the models and use it to build guardrails against harmful output. I also design watermarks that show where generated content comes from.</p>
 
 <p><strong><a href="/research">Try out our work</a></strong></p>
 
