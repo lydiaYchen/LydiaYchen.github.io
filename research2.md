@@ -1,3 +1,22 @@
+<style>
+/* divider between papers */
+main hr { border: 0; border-top: 2px solid #A9D8D8; height: 0; margin: 32px 0; }
+main hr:first-of-type { border-color: transparent; margin: 12px 0; }
+main h2 { font-size: 34px; margin: 0; }
+/* 1. title */
+main h3 { font-size: 23px; font-weight: 700; line-height: 1.3; color: #222; margin: 0 0 10px; }
+/* 2. authors */
+main h3 + p { font-size: 17px; line-height: 1.5; color: #555; margin: 0 0 10px; }
+/* 3. venue and links */
+main h4 { display: inline-block; font-size: 16px; font-weight: 700; line-height: 1.6; color: #1f5a60; margin: 0 18px 0 0; }
+main h4 a { font-weight: 400; }
+/* 4. citation */
+main details { display: inline-block; font-size: 14px; }
+main details[open] { display: block; }
+main summary { color: #767676; cursor: pointer; }
+main pre { font-size: 13px; line-height: 1.6; background: #F3FAFA; border: 0; padding: 16px 20px; margin: 10px 0 0; white-space: pre-wrap; }
+@media (max-width: 767px) { main h2 { font-size: 28px; } main h3 { font-size: 20px; } main h3 + p { font-size: 16px; } }
+</style>
 
 A complete list from [dblp](https://dblp.org/pid/93/2896.html)
 
