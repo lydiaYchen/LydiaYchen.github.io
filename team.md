@@ -143,6 +143,12 @@ lydiaychen@ieee.org
   </tr>
 
   <tr>
+    <td>xia
+      <img class="profile-img" src="../assets/img/summer.jpeg" alt="Summer Xia" title="phd" />
+      <div class="profile-name">
+        <a href="mailto:">Summer Zixiuan Xia</a>
+      </div>
+    </td>
     <td>
       <img class="profile-img" src="../assets/img/Nic_photo.jpg" alt="Nikolay Blagoev" title="phd" />
       <div class="profile-name">
