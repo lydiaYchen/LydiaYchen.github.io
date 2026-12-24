@@ -4,9 +4,11 @@ cover-img: assets/img/Banner.jpg
 title: About me
 ---
 <style>
-.band { background: #CEEDED; box-shadow: 0 0 0 100vmax #CEEDED; clip-path: inset(0 -100vmax); padding: 28px 0 14px; margin: 40px 0; }
-.band h2 { margin-top: 0; }
+.band { background: #1f5a60; box-shadow: 0 0 0 100vmax #1f5a60; clip-path: inset(0 -100vmax); color: #fff; padding: 36px 0 28px; margin: 40px 0 0; }
+.band h2 { color: #fff; font-size: 28px; margin: 0 0 10px; }
 .band h2 ~ h2 { margin-top: 32px; }
+.band p { margin: 0 0 10px; }
+.band ul { margin: 0 0 10px; }
 </style>
 
 
