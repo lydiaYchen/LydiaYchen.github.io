@@ -7,73 +7,162 @@ js:
 cover-img:
   - "assets/img/Banner2.jpg" : "Dolomiti"
   - "assets/img/Banner3.jpg" : "Switzerland"
-  - "assets/img/Banner4-Greina.jpg" : "Greina Plateu, Switzerland"
+  - "assets/img/Banner4-Greina.jpg" : "Greina Plateau, Switzerland"
   - "assets/img/Banner5-Buc.jpg" : "Brač, Croatia"
   - "assets/img/Finland.jpg" : "Finland"
-
-  
 title: Lydia Y. Chen
 subtitle: Distributed Machine Learning Systems Lab
 ---
 
 <style>
-    .div-1 {
-        background-color: #eff1f0;
-    }
-    
+.home { color: #000; font-size: 19px; line-height: 1.55; }
+.home p { margin: 0 0 24px; }
+.home h2 { color: #000; font-size: 40px; font-weight: 800; line-height: 1.1; margin: 72px 0 28px; }
+.home h3 { color: #000; font-size: 25px; font-weight: 800; line-height: 1.2; margin: 0 0 10px; }
+.home .lead-text { font-size: 28px; font-weight: 700; line-height: 1.35; margin: 16px 0 28px; }
+.home a { color: #0b5563; }
+.home a:hover { color: #000; }
+
+/* two research topics, side by side */
+.home .topics { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; margin-bottom: 32px; }
+.home .topics p { margin: 0; }
+.home .topics h3 { font-size: 23px; }
+
+/* news: colour band over the full window width, compact rows.
+   Deep teal, a darker shade of the navbar colour. To change it, edit --band. */
+.home .news { --band: #1f5a60; background: var(--band); color: #fff; font-size: 17px; line-height: 1.35;
+  margin: 64px 0; padding: 40px 0 36px; box-shadow: 0 0 0 100vmax var(--band); clip-path: inset(0 -100vmax); }
+.home .news h2 { color: #fff; margin: 0 0 20px; }
+.home .news a { color: #fff; }
+.home .news a:hover { color: #ffd98a; }
+.home .venue { display: grid; grid-template-columns: 120px 1fr; gap: 16px; margin-bottom: 10px; }
+.home .venue h3 { color: #fff; font-size: 17px; line-height: 1.35; margin: 0; }
+.home .venue ul { list-style: none; margin: 0; padding: 0; }
+.home .venue li { margin: 0 0 4px; }
+.home .venue li:last-child { margin-bottom: 0; }
+.home .news p { margin: 20px 0 0; }
+.home .spotlight { color: #ffd98a; font-weight: 700; white-space: nowrap; }
+@media (min-width: 1200px) { .home .venue { margin-right: -200px; } }
+
+@media (max-width: 767px) {
+  .home .lead-text { font-size: 24px; }
+  .home h2 { font-size: 34px; margin-top: 56px; }
+  .home .topics { grid-template-columns: 1fr; gap: 32px; }
+  .home .venue { grid-template-columns: 1fr; gap: 2px; margin-bottom: 14px; }
+}
 </style>
 
-I am a professor at <strong>University of Neuchatel</strong> and TU Delft. I am the director of Distributed Learning Systems Lab. I returned to academia, after a decade of industry experience at the IBM Research Zurich Lab.  My research interests lie in the distinct areas of deep learning, distributed systems, and trust worthy technology.  My research is supported by the Swiss National Science Foundation, Dutch National Science Foundation, the European Union, IBM Research, ABB, TU Delft, ASM, Tata Steel, and ASML. My recent research focuses on following research questions.
- <!-- 
-<br>
-<br>
-My recent research focuses on generative AI and distributed machine learning algorithms and systems leads me to address following exciting research areas and questions.
+<div class="home">
+
+<p class="lead-text">I am a professor at the University of Neuchâtel and TU Delft, and the director of the Distributed Machine Learning Systems Lab.</p>
+
+<p>I returned to academia after a decade of industry experience at the IBM Research Zurich Lab. My research interests are deep learning, distributed systems and AI safety.</p>
+
+<!-- <p>I have multiple <strong>open PhD positions</strong>. If you are interested in them, please drop me an email at lydiaychen@ieee.org.</p> -->
+
+<h2>Research</h2>
+
+<div class="topics">
+  <div>
+    <h3>Structured data generation</h3>
+    <p>How can we generate tables, graphs and time series that are as useful as real data? I design diffusion and language models that create realistic data for natural science and manufacturing, and protect the privacy of the original records. My recent work also deepens the theory behind these models, to explain how and why they work.</p>
+  </div>
+  <div>
+    <h3>AI safety</h3>
+    <p>How can we keep generative models safe when people try to attack or misuse them? I study what happens inside the models and use it to build guardrails against harmful output. I also design watermarks that show where generated content comes from.</p>
+  </div>
+</div>
+
+<p><strong><a href="/research">Try out our work</a></strong></p>
+
+<div class="news">
+
+<h2>News</h2>
+
+<div class="venue">
+  <h3><a href="https://iclr.cc/Conferences/2027">ICLR’27</a></h3>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2609.33702">Understanding Confabulation and Rethinking Reconstruction in Activation Explanations</a></li>
+    <li><a href="https://openreview.net/forum?id=PXiIM6qkQC">Class-Consistent Image Generation from Tabular Data</a></li>
+  </ul>
+</div>
+
+<div class="venue">
+  <h3><a href="https://satml.org/">SaTML’27</a></h3>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2608.07430">Diffusion LLMs as Targets and Adversaries: Mechanistic Safety Exploits</a></li>
+  </ul>
+</div>
+
+<div class="venue">
+  <h3><a href="https://2027.eurosys.org/">EuroSys’27</a></h3>
+  <ul>
+    <li>Lydia serves as TPC co-chair</li>
+  </ul>
+</div>
+
+<div class="venue">
+  <h3><a href="https://neurips.cc/Conferences/2026">NeurIPS’26</a></h3>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2609.33634">Safety Reconstructed: Generative Modeling via Masked Diffusion Builds Strong Safety Guardrails</a> <span class="spotlight">Spotlight</span></li>
+    <li><a href="https://openreview.net/forum?id=GXxPzaSox4">GOLIATH: Gradient Inversion of Tabular Diffusion Models</a></li>
+    <li><a href="https://neurips.cc/virtual/2026/160647">Cadence: Music-Responsive Stage Lighting in Concert Video Generation</a></li>
+  </ul>
+</div>
+
+<div class="venue">
+  <h3><a href="https://petsymposium.org/2026/">PETs’26</a></h3>
+  <ul>
+    <li><a href="https://petsymposium.org/popets/2026/popets-2026-0115.php">Measuring Legislature-Aligned Privacy Risks in Synthetic Graphs</a></li>
+  </ul>
+</div>
+
+<div class="venue">
+  <h3><a href="https://icml.cc/Conferences/2026">ICML’26</a></h3>
+  <ul>
+    <li><a href="https://proceedings.mlr.press/v306/gantes26a.html">SuperHype: Hypergraph Generation via Graph-Superposition Decomposition</a></li>
+  </ul>
+</div>
+
+<div class="venue">
+  <h3><a href="https://2026.aclweb.org/">ACL’26</a></h3>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2511.09780">Hail to the Thief: Exploring Attacks and Defenses in Decentralised GRPO</a> (Findings)</li>
+  </ul>
+</div>
+
+<div class="venue">
+  <h3><a href="https://iclr.cc/Conferences/2026">ICLR’26</a></h3>
+  <ul>
+    <li><a href="https://openreview.net/forum?id=92fliNrbxY">CheckMate! Watermarking Graph Diffusion Models in Polynomial Time</a></li>
+    <li><a href="https://openreview.net/forum?id=GKJHPHNFIx">Detective SAM: Adaptive AI-Image Forgery Localization</a></li>
+    <li><a href="https://arxiv.org/abs/2602.07875">Harpoon: Generalised Manifold Guidance for Conditional Tabular Diffusion</a></li>
+  </ul>
+</div>
+
+<div class="venue">
+  <h3><a href="https://2026.sigmod.org/">SIGMOD’26</a></h3>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2503.06231">WaveStitch: Flexible and Fast Conditional Time Series Generation with Diffusion Models</a></li>
+  </ul>
+</div>
+
+<!-- NeurIPS 25: remove this line and the closing one below to show it again
+<div class="venue">
+  <h3><a href="https://neurips.cc/Conferences/2025">NeurIPS’25</a></h3>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2506.06407">TimeWak: Temporal Chained-Hashing Watermark for Time Series Data</a> <span class="spotlight">Spotlight</span></li>
+    <li><a href="https://neurips.cc/virtual/2025/poster/116892">Collaborative and Confidential Junction Trees for Hybrid Bayesian Networks</a></li>
+  </ul>
+</div>
 -->
-<br>
-<br>
-<!--I have multiple  <strong>open PhD positions</strong>. If you are interested in them, please drop me an email at lydiaychen@ieee.org.
--->
 
-<li> <strong>Generative AI systems</strong>:
-how to discover the unnkown via the power of generative models, ranging from tables, time series to graph? I am exploring large langague models and diffusion models in collaboration with scientiest in natural science and manufactoring.
-<li>  <strong>Trustworthy learning systems</strong>:
-how to make learning algorithms robust and verifiable against adversaries that maliciously manipulate data input? I am designing practical strategies and theories against adversaries, e.g., watermarks</li>
-<br>
-<strong>Try out our <a href="https://lydiaychen.com/research/"> work </a></strong>
-<!--
-<li> <strong>Privacy-preserving learning systems by synthetic data and federated learning </strong>: 
-how to maximize the knowledge of  while maintaining data privacy ? I am combining the deep generative models, federated learning and privacy-enhancing technologies as a privacy-preserving data sharing solution. </li>
+<p><strong><a href="/axiv">Old news</a></strong></p>
 
+</div>
 
-<li >Federated machine learning systems:
-how to decentralizedly learn deep learning models on heterogeneous clients who contentiously encounter new learning tasks and data domain shift? I am working on domain adaptation, and continual learning in FL. </li>
--->
-<br>
-<br>
- <div class="div-1">
- <h2>News</h2>
-<li>[12/26] Our paper,  <a href="https//openreview.net/forum?id=4723QgUFEq&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions)">  “Understanding Confabulation and Rethinking Reconstruction in Activation Explanations" </a>, at <a href="https://neurips.cc/Conferences/2026//"> ICLR 27</a></li>    
-<li>[12/26] Our paper, <a href="https://openreview.net/forum?id=oIxNRF9huQ#discussion">  “Class-Consistent Image Generation from Tabular Data" </a>, at <a href="https://neurips.cc/Conferences/2026//">  ICLR 27</a></li>    
-<li>[12/26] Our paper, <a href="">  “Diffusion LLMs as Targets and Adversaries: Mechanistic Safety Exploitss" </a>, at <a> SatML 27</a></li>    
- <li>[09/26] Our paper, <a href="https://openreview.net/forum?id=oIxNRF9huQ#discussion">  “Safety Reconstructed: Generative Modeling via Masked Diffusion Builds Strong Safety Guardrails" </a>, as a <span style="color: #ff0000"> spotlight paper </span> at <a href="https://neurips.cc/Conferences/2026//"> NeurIPS 26</a></li>    
- <li>[09/26] Our paper, <a href="https://openreview.net/forum?id=GXxPzaSox4#discussion">  “GOLIATH: Gradient Inversion of Tabular Diffusion Models" </a> , is accepted at <a href="https://neurips.cc/Conferences/2026//"> NeurIPS 26</a></li>    
-<li> [09/26] Our paper, <a href="">  “Cadence: Music-Responsive Stage Lighting in Concert Video Generation" </a> , is accepted at <a href="https://neurips.cc/Conferences/2026//"> NeurIPS 26</a></li>    
- <li>[06/26] Our paper,<a href="https://github.com/AbeleMM/synthegranon">  “Measuring Legislature-Aligned Privacy Risks in Synthetic Graphs" </a>, is accepted at <a href="https://petsymposium.org/"> PETs 26</a></li>    
- <li>[04/26] Our paper, <a href="https://openreview.net/pdf?id=VasXWJMqSp">  “SuperHype: Hypergraph Generation via Graph-Superposition Decomposition" </a>, is accepted at <a href="https://icml.cc/Conferences/2026/"> ICML 26</a></li>    
- <li>[04/26] Our paper, <a href="https://arxiv.org/abs/2511.09780">  “Hail to the Thief: Exploring Attacks and Defenses in Decentralised GRPO" </a>, is accepted at <a href="https://icml.cc/Conferences/2026/"> ACL 26</a></li>    
- <li>[01/26] Our paper, <a href="https://openreview.net/forum?id=92fliNrbxY&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2026%2FConference%2FAuthors%23your-submissions">  “CheckMate! Watermarking Graph Diffusion Models in Polynomial Time" </a>, is accepted at <a href="https://iclr.cc/Conferences/2026//"> ICLR 26</a></li>    
- <li>[01/26] Our paper, <a href="https://openreview.net/forum?id=GKJHPHNFIx&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2026%2FConference%2FAuthors%23your-submissions">  “Detective SAM: Adaptive AI-Image Forgery Localization" </a> , is accepted at <a href="https://iclr.cc/Conferences/2026//"> ICLR 26</a></li>    
- <li>[01/26] Our paper, <a href="https://openreview.net/forum?id=G5g6tDg1ZE&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2026%2FConference%2FAuthors%23your-submissions">  “Harpoon: Generalised Manifold Guidance for Conditional Tabular Diffusion" </a>, is accepted at <a href="https://2026.aclweb.org/"> ICLR 26</a></li>    
- <li>[11/25] Lydia will serve <a href="https://2027.eurosys.org/"> EuroSys 27 </a> TPC co-chairs </li>
- <li>[09/25] Our paper, <a href="https://arxiv.org/pdf/2506.06407">  “TimeWak: Temporal Chained-Hashing Watermark for Time Series Data" </a>, as a <span style="color: #ff0000"> spotlight paper </span> at <a href="https://neurips.cc/Conferences/2025//"> NeurIPS 25</a></li>    
- <li>[09/25] Our paper, <a href="https://github.com/r-gheda/hybrid-ccjt">  “Collaborative and Confidential Junction Trees for Hybrid Bayesian Networks" </a> , is accepted at <a href="https://neurips.cc/Conferences/2025//"> NeurIPS 25</a></li>    
- <li>[09/25] Our paper, <a href="https://arxiv.org/pdf/2503.06231">  “WaveStitch: Flexible and Fast Conditional Time Series Generation with Diffusion Models" </a>, is accepted at <a href="https://2026.sigmod.org//"> SIGMOD 26</a></li>    
+<h2 style="margin-top: 0;">Supported by</h2>
 
-<br>    
- 
-<a href="/axiv">Old News.....</a> 
- </div>
+<p>Swiss National Science Foundation, Dutch National Science Foundation, the European Union, IBM Research, ABB, TU Delft, ASM, Tata Steel and ASML.</p>
 
-<br>
-<br>
-    
+</div>
