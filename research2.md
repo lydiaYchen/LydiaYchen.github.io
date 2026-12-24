@@ -5,11 +5,11 @@ A complete list from [dblp](https://dblp.org/pid/93/2896.html)
 ## All papers with code
 
 ---
-## Understanding Confabulation and Rethinking Reconstruction in Activation Explanations
+### Understanding Confabulation and Rethinking Reconstruction in Activation Explanations
 
 Gert Lek, Zixuan Xia, Pin-Yu Chen, Lydia Chen
 
-#### arXiv:  [📄 Paper](https://arxiv.org/abs/2609.33702)
+#### ICLR 2026  [📄 Paper](https://arxiv.org/abs/2609.33702)
 
 <details>
 <summary>Citation</summary>
@@ -19,14 +19,14 @@ Gert Lek, Zixuan Xia, Pin-Yu Chen, Lydia Chen
 lek2026confabulation,
 title={Understanding Confabulation and Rethinking Reconstruction in Activation Explanations},
 author={Gert Lek and Zixuan Xia and Pin-Yu Chen and Lydia Chen},
-journal={arXiv preprint arXiv:2609.33702},
+journal={ICLR26},
 year={2026},
 url={https://arxiv.org/abs/2609.33702}
 }
 </pre>
 </details>
 
-## Safety Reconstructed: Generative Modeling via Masked Diffusion Builds Strong Safety Guardrails
+### Safety Reconstructed: Generative Modeling via Masked Diffusion Builds Strong Safety Guardrails
 
 Gert Lek, Abele Malan, Chaoyi Zhu, Pin-Yu Chen, Robert Birke, Lydia Chen
 
@@ -50,7 +50,7 @@ note={Spotlight}
 
 ---
 
-## GOLIATH: Gradient Inversion of Tabular Diffusion Models
+### GOLIATH: Gradient Inversion of Tabular Diffusion Models
 
 Giulio Segalini, Aditya Shankar, Jérémie Decouchant, Lydia Y. Chen
 
@@ -71,7 +71,7 @@ Giulio Segalini, Aditya Shankar, Jérémie Decouchant, Lydia Y. Chen
 </details>
 
 ---
-## Cadence: Music-Responsive Stage Lighting in Concert Video Generation
+### Cadence: Music-Responsive Stage Lighting in Concert Video Generation
 
 Jean Pool Pereyra Principe, Zhi Wen Soi, Lydia Chen
 
